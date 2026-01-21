@@ -1,0 +1,114 @@
+/* =========================
+   Algemene layout
+========================= */
+
+.pokemon-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.pokemon-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 16px;
+    width: 180px;
+    text-align: center;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.pokemon-card h3,
+.pokemon-card h4 {
+    margin: 0 0 8px 0;
+    text-transform: capitalize;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   Afbeeldingen
+========================= */
+
+.pokemon-card img {
+    width: 96px;
+    height: 96px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+/* =========================
+   Tekst
+========================= */
+
+.pokemon-card p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* =========================
+   Zoekbalk
+========================= */
+
+.pokemon-search {
+    max-width: 300px;
+    position: relative;
+}
+
+#pokemon_search_input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+#pokemon_search_results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-top: none;
+    z-index: 10;
+}
+
+.pokemon-suggestion {
+    padding: 6px 10px;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+.pokemon-suggestion:hover {
+    background: #f0f0f0;
+}
+
+/* =========================
+   Zoekresultaat kaart
+========================= */
+
+#pokemon_search_card {
+    margin-top: 16px;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 600px) {
+    .pokemon-list {
+        justify-content: center;
+    }
+
+    .pokemon-card {
+        width: 100%;
+        max-width: 260px;
+    }
+}
